@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750" role="img" aria-labelledby="title">
+<title id="title">GainBK testing feature illustration</title>
+<rect width="1200" height="750" fill="#f3eee5"/>
+<rect x="62" y="54" width="1076" height="642" rx="26" fill="#57442e"/>
+<g fill="none" stroke="#fff4de" stroke-opacity=".17" stroke-width="4">
+<circle cx="965" cy="262" r="179"/><circle cx="965" cy="262" r="119"/><path d="M786 262h352M965 83v358"/>
+</g>
+<text x="123" y="161" fill="#fff5e6" font-size="32" font-family="Arial,sans-serif" font-weight="700" letter-spacing="6">GAINBK</text>
+<text x="123" y="292" fill="#fff5e6" font-size="74" font-family="Arial,sans-serif" font-weight="700">PLAYTESTING</text>
+<g><rect x="123" y="378" rx="12" width="598" height="60" fill="#9d7240"/><circle cx="155" cy="408" r="6" fill="#fff4de"/><text x="179" y="419" fill="#fff9eb" font-family="Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="2">SCORE &amp; TIME</text></g>
+<g><rect x="123" y="460" rx="12" width="598" height="60" fill="#9d7240"/><circle cx="155" cy="490" r="6" fill="#fff4de"/><text x="179" y="501" fill="#fff9eb" font-family="Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="2">REJECTED GUESSES</text></g>
+<g><rect x="123" y="542" rx="12" width="598" height="60" fill="#9d7240"/><circle cx="155" cy="572" r="6" fill="#fff4de"/><text x="179" y="583" fill="#fff9eb" font-family="Arial,sans-serif" font-weight="700" font-size="28" letter-spacing="2">CSV EXPORT</text></g>
+</svg>
